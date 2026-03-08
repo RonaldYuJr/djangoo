@@ -1,0 +1,51 @@
+# Environment variables
+.env
+
+# Python
+*.pyc
+*.pyo
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+env/
+
+# Database
+db.sqlite3
+
+# Static files
+staticfiles/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node (for frontend)
+node_modules/
+frontend/build/
+# Python / Django
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+db.sqlite3
+*.log
+
+# Environment variables (NEVER push this)
+.env
+
+# Frontend
+frontend/node_modules/
+frontend/build/
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+desktop.ini
